@@ -1,0 +1,46 @@
+{
+  "type": "FeatureCollection",
+  "_nota": "COORDENADAS APROXIMADAS. Verificar cada punto en el sitio o con el modo editor (agrega ?editar a la URL y haz clic en el mapa).",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "id": "avenida", "tipo": "avenida", "nombre": "Av. Víctor Emilio Estrada" },
+      "geometry": { "type": "LineString", "coordinates": [
+        [-79.9128, -2.1693], [-79.9095, -2.1686], [-79.9060, -2.1678],
+        [-79.9025, -2.1670], [-79.8995, -2.1662], [-79.8970, -2.1655]
+      ]}
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "tramo-conteo", "tipo": "tramo", "nombre": "Tramo del conteo: puente de Miraflores – parque Jerusalén" },
+      "geometry": { "type": "LineString", "coordinates": [
+        [-79.9128, -2.1693], [-79.9095, -2.1686], [-79.9060, -2.1678], [-79.9040, -2.1674]
+      ]}
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "alexis", "tipo": "personaje", "nombre": "Alexis y Karla", "lugar": "Entre Las Monjas y Ficus" },
+      "geometry": { "type": "Point", "coordinates": [-79.9010, -2.1666] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "marcos", "tipo": "personaje", "nombre": "Marcos Montoya", "lugar": "C. C. Plaza Triángulo" },
+      "geometry": { "type": "Point", "coordinates": [-79.9045, -2.1675] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "familia", "tipo": "personaje", "nombre": "Una madre y tres niños", "lugar": "Cerca del bar Provenza, Laureles" },
+      "geometry": { "type": "Point", "coordinates": [-79.9075, -2.1681] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "maricela", "tipo": "personaje", "nombre": "Maricela", "lugar": "Cerca de Ilanes" },
+      "geometry": { "type": "Point", "coordinates": [-79.9105, -2.1688] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "id": "guido", "tipo": "personaje", "nombre": "Don Guido Preciado", "lugar": "Sector de la calle Costanera" },
+      "geometry": { "type": "Point", "coordinates": [-79.8985, -2.1659] }
+    }
+  ]
+}

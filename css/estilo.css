@@ -1,0 +1,79 @@
+:root {
+  --noche: #0d0f14;
+  --noche-2: #161a23;
+  --chaleco: #d4ff3a;
+  --contorno: #ff2a2a;
+  --farol: #ffb547;
+  --texto: #ececec;
+  --texto-2: #9aa0ad;
+  --trama: radial-gradient(circle, #1f2431 1px, transparent 1.3px) 0 0 / 7px 7px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--noche); color: var(--texto); font-family: "Source Sans 3", system-ui, sans-serif; }
+h1, h2, .etiqueta, .num, .antetitulo { font-family: "Oswald", sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+
+/* Portada */
+.portada { position: relative; height: 100vh; overflow: hidden; }
+.portada img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.7); }
+.portada-texto { position: absolute; left: 6vw; bottom: 12vh; max-width: 560px; }
+.portada h1 { font-size: clamp(48px, 9vw, 104px); line-height: .9; margin: .2em 0; color: var(--chaleco); text-shadow: 3px 3px 0 var(--contorno); }
+.antetitulo { color: var(--farol); font-size: 16px; margin: 0; }
+.bajada { font-size: 20px; line-height: 1.45; }
+.credito { font-size: 12px; color: var(--texto-2); }
+.baja { position: absolute; bottom: 3vh; left: 50%; transform: translateX(-50%); font-family: Oswald, sans-serif; color: var(--texto-2); }
+
+/* Historia con mapa fijo */
+#historia { position: relative; }
+#mapa { position: sticky; top: 0; height: 100vh; width: 100%; z-index: 0; background: var(--noche); }
+.pasos { position: relative; z-index: 1; margin-top: -100vh; padding: 0 6vw; pointer-events: none; }
+.paso {
+  pointer-events: auto;
+  max-width: 400px; margin: 0 0 70vh; padding: 22px 24px;
+  background: rgba(13, 15, 20, .92); border-left: 4px solid var(--chaleco);
+  opacity: .35; transition: opacity .3s;
+}
+.paso:first-child { margin-top: 40vh; }
+.paso:last-child { margin-bottom: 50vh; }
+.paso.activo { opacity: 1; }
+.paso h2 { font-size: 28px; line-height: 1.05; margin: .2em 0 .5em; }
+.paso p { font-size: 17px; line-height: 1.55; margin: 0 0 .7em; }
+.etiqueta { color: var(--chaleco); font-size: 13px; margin: 0 !important; }
+.dato { font-family: Oswald, sans-serif; font-size: 22px !important; color: var(--farol); }
+
+.cifras { display: flex; gap: 12px; margin-top: 12px; }
+.cifras div { flex: 1; padding: 10px 12px; background: var(--noche-2); }
+.cifras span { display: block; font-size: 13px; color: var(--texto-2); }
+.cifras .num { font-size: 30px; color: var(--chaleco); }
+.cifras .alerta { outline: 2px solid var(--contorno); }
+.cifras .alerta .num { color: #fff; }
+
+/* Pictograma del conteo */
+.pictograma { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.pictograma i { width: 18px; height: 30px; border-radius: 9px 9px 3px 3px; background: var(--chaleco); }
+.pictograma i.nino { height: 20px; align-self: flex-end; background: #ff8a1f; outline: 2px solid var(--contorno); outline-offset: 1px; }
+
+/* Marcadores */
+.marcador {
+  width: 22px; height: 22px; border-radius: 50%;
+  background: radial-gradient(circle, var(--chaleco) 1.6px, #222a0c 1.8px) 0 0 / 5px 5px;
+  border: 3px solid var(--contorno);
+  transition: transform .3s;
+}
+.marcador.activo { transform: scale(1.6); }
+.leaflet-tooltip.rotulo {
+  background: var(--noche); color: #fff; border: 1px solid var(--contorno); border-radius: 0;
+  font-family: Oswald, sans-serif; text-transform: uppercase; font-size: 13px; box-shadow: none;
+}
+.leaflet-tooltip.rotulo::before { display: none; }
+.leaflet-container { font-family: "Source Sans 3", sans-serif; }
+
+footer { padding: 30px 6vw 60px; color: var(--texto-2); font-size: 13px; background: var(--trama), var(--noche); }
+
+/* Modo editor */
+.editor { position: fixed; bottom: 12px; right: 12px; z-index: 999; background: #000; color: var(--chaleco); font: 13px monospace; padding: 8px 10px; border: 1px solid var(--chaleco); }
+
+@media (max-width: 700px) {
+  .paso { max-width: none; margin-bottom: 80vh; }
+  .paso h2 { font-size: 24px; }
+}
